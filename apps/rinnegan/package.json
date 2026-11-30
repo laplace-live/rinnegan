@@ -38,8 +38,8 @@
   },
   "devDependencies": {
     "@laplace.live/bilibili-qr": "^0.1.0",
+    "@laplace.live/chat-sdk": "^1.0.0",
     "@laplace.live/event-bridge-sdk": "^1.2.2",
-    "@laplace.live/event-types": "^2.0.21",
     "@laplace.live/login-sync": "^1.2.1",
     "@laplace.live/rinnegan-sdk": "workspace:*",
     "@types/bun": "latest",

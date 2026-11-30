@@ -1,4 +1,4 @@
-import type { LaplaceEvent, Message } from '@laplace.live/event-types'
+import type { LaplaceEvent, Message } from '@laplace.live/chat-sdk'
 
 import type { ChatMessage } from './types.ts'
 

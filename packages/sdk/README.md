@@ -6,13 +6,13 @@ dependencies and runs wherever modern JavaScript does: browsers, Bun, Node.js an
 
 ```bash
 bun add @laplace.live/rinnegan-sdk
-bun add @laplace.live/event-types   # optional peer: types the LaplaceEvents used below
+bun add @laplace.live/chat-sdk   # optional peer: types the LaplaceEvents used below
 ```
 
 ## Judge danmaku as they arrive
 
 ```ts
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import { Detector, PATTERN_LABELS, toChatMessage, VERDICT_LABELS } from '@laplace.live/rinnegan-sdk'
 
 const detector = new Detector()
@@ -38,7 +38,7 @@ the whole session: start a new `Detector` per stream to release them. Every text
 too, so a 手动融入 viewer's `history`, and a flagged user's in `summaries()`, lists each one as a chant, a +1 or a line
 of their own; that grows with every danmaku, so pass `manualHistory: false` for long live sessions.
 
-Without `@laplace.live/event-types`, keep `skipLibCheck` on, since the types of `toChatMessage` and `extractMessages`
+Without `@laplace.live/chat-sdk`, keep `skipLibCheck` on, since the types of `toChatMessage` and `extractMessages`
 refer to it. Danmaku from elsewhere can be passed to `ingest` directly as a `ChatMessage`, its `timestamp` in Unix ms.
 A source that keeps whole seconds only, such as Bilibili's own danmaku records, works too: the detector notices and
 leaves out the evidence that needs sub-second timing.

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import type { Message } from '@laplace.live/event-types'
+import type { Message } from '@laplace.live/chat-sdk'
 
 import { extractMessages, toChatMessage } from './events.ts'
 import { messageEvent } from './testing/events.ts'

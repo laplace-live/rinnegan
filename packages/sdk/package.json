@@ -37,15 +37,15 @@
     "test": "bun test"
   },
   "peerDependencies": {
-    "@laplace.live/event-types": "^2.0.21"
+    "@laplace.live/chat-sdk": "^1.0.0"
   },
   "peerDependenciesMeta": {
-    "@laplace.live/event-types": {
+    "@laplace.live/chat-sdk": {
       "optional": true
     }
   },
   "devDependencies": {
-    "@laplace.live/event-types": "^2.0.21",
+    "@laplace.live/chat-sdk": "^1.0.0",
     "@types/bun": "latest",
     "typescript": "^7.0.2"
   },

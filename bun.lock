@@ -20,8 +20,8 @@
       },
       "devDependencies": {
         "@laplace.live/bilibili-qr": "^0.1.0",
+        "@laplace.live/chat-sdk": "^1.0.0",
         "@laplace.live/event-bridge-sdk": "^1.2.2",
-        "@laplace.live/event-types": "^2.0.21",
         "@laplace.live/login-sync": "^1.2.1",
         "@laplace.live/rinnegan-sdk": "workspace:*",
         "@types/bun": "latest",
@@ -32,15 +32,15 @@
       "name": "@laplace.live/rinnegan-sdk",
       "version": "0.3.0",
       "devDependencies": {
-        "@laplace.live/event-types": "^2.0.21",
+        "@laplace.live/chat-sdk": "^1.0.0",
         "@types/bun": "latest",
         "typescript": "^7.0.2",
       },
       "peerDependencies": {
-        "@laplace.live/event-types": "^2.0.21",
+        "@laplace.live/chat-sdk": "^1.0.0",
       },
       "optionalPeers": [
-        "@laplace.live/event-types",
+        "@laplace.live/chat-sdk",
       ],
     },
   },
@@ -67,7 +67,7 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@2.6.4", "", { "os": "win32", "cpu": "x64" }, "sha512-pYsMy5AThiHFOZAsngg8qN4PurM6nInKBhVX7sbj3eNpRQqo1Hb0MgCwPL7VqVMrmcEEMj9Ks3qbkallR65e8g=="],
 
-    "@bufbuild/protobuf": ["@bufbuild/protobuf@2.16.0", "", {}, "sha512-FWa0sPlqYGJgpTs6OxBRcL/AW4JT0OIO+W1ajerluoTVh8CV0B7XM1qsNCRgnkSCkRCgOICKHRQlY17jrsm0+Q=="],
+    "@bufbuild/protobuf": ["@bufbuild/protobuf@2.17.0", "", {}, "sha512-hcPkSz6D7MiTU/5VBBhK+kxaYDoOdQ6yJRFJ3kS8Nydp+VZXfg1vrpABKPNod8bXMufsVCmiUJVIKFzCzta4uw=="],
 
     "@changesets/apply-release-plan": ["@changesets/apply-release-plan@8.1.1", "", { "dependencies": { "@changesets/config": "^4.0.1", "@changesets/format": "^0.1.2", "@changesets/git": "^4.0.1", "@changesets/should-skip-package": "^1.0.0", "@changesets/types": "^7.0.0", "import-meta-resolve": "^4.2.0", "jsonc-parser": "^3.3.1", "semver": "^7.8.1" } }, "sha512-nk2Hbq3M9NeHMdaIRBDvawKrQJzXB9sGyBUE5yWnIKtvdcNCPj75zBekJYr0gTT2ecJH3eFeTrc8eisPImcv0Q=="],
 
@@ -105,6 +105,8 @@
 
     "@laplace.live/bilibili-qr": ["@laplace.live/bilibili-qr@0.1.0", "", {}, "sha512-DGCelYSbuK2sY4Ehx/0XaWkZK/0Bn5JUjqiqGOFWIr2R3L7ofN+1k4+w0mZFKmENHN8UULiN4621Lj57fk+QgQ=="],
 
+    "@laplace.live/chat-sdk": ["@laplace.live/chat-sdk@1.0.0", "", { "dependencies": { "@bufbuild/protobuf": "^2.17.0", "@laplace.live/internal": "^1.3.42", "@laplace.live/ws": "^8.2.0" } }, "sha512-Eo0guXVSQ4eQLMrK+bHRWXpQbzQNfRQU7ZB5ms/+bKjUSbP++E/JXRP+PjYVc0h/+1Oxt+rZZLY9gUbUYwjoGg=="],
+
     "@laplace.live/event-bridge-sdk": ["@laplace.live/event-bridge-sdk@1.2.2", "", { "dependencies": { "@laplace.live/event-types": "^2.0.21" } }, "sha512-kW9bueXjk6fNbLdEERA2p09zuprwSDMyA0rlT7wpWCnWykRsAsMHJiEMKfsCw6s7++Lf/fLz72f4XiV4ZwklVw=="],
 
     "@laplace.live/event-types": ["@laplace.live/event-types@2.0.21", "", { "dependencies": { "@bufbuild/protobuf": "^2.13.0", "@laplace.live/internal": "^1.3.28" }, "peerDependencies": { "typescript": "^6.0.3" } }, "sha512-yzJtRW9AmEKGTZGChFmDJgjpoRW+gAde2pVcVpj4Qosbbt1DkldRVkFQj4uu+Asa25muW22VsbFajco0rHqFnQ=="],
@@ -116,6 +118,8 @@
     "@laplace.live/rinnegan": ["@laplace.live/rinnegan@workspace:apps/rinnegan"],
 
     "@laplace.live/rinnegan-sdk": ["@laplace.live/rinnegan-sdk@workspace:packages/sdk"],
+
+    "@laplace.live/ws": ["@laplace.live/ws@8.2.0", "", { "dependencies": { "@laplace.live/internal": "^1.3.39" } }, "sha512-jBiDSXjAuaLcqdoxIT1DonBUxUnHO1scwuyXcO1HtL9JGKasaYiBN1wxhDXCQNkJA7ErPgcBG/+8WJiEDwyHXQ=="],
 
     "@manypkg/find-root": ["@manypkg/find-root@3.1.0", "", { "dependencies": { "@manypkg/tools": "^2.1.0" } }, "sha512-BcSqCyKhBVZ5YkSzOiheMCV41kqAFptW6xGqYSTjkVTl9XQpr+pqHhwgGCOHQtjDCv7Is6EFyA14Sm5GVbVABA=="],
 
@@ -214,6 +218,8 @@
     "uqr": ["uqr@0.1.3", "", {}, "sha512-0rjE8iEJe4YmT9TOhwsZtqCMRLc5DXZUI2UEYUUg63ikBkqqE5EYWaI0etFe/5KUcmcYwLih2RND1kq+hrUJXA=="],
 
     "yaml": ["yaml@2.9.1", "", { "bin": { "yaml": "bin.mjs" } }, "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw=="],
+
+    "@laplace.live/event-types/@bufbuild/protobuf": ["@bufbuild/protobuf@2.16.0", "", {}, "sha512-FWa0sPlqYGJgpTs6OxBRcL/AW4JT0OIO+W1ajerluoTVh8CV0B7XM1qsNCRgnkSCkRCgOICKHRQlY17jrsm0+Q=="],
 
     "@types/node/undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
   }
