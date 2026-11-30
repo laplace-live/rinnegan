@@ -1,5 +1,11 @@
 # @laplace.live/rinnegan-sdk
 
+## 0.4.0
+
+### Minor Changes
+
+- c411df6: Switch the optional types peer to `@laplace.live/chat-sdk`
+
 ## 0.3.0
 
 ### Minor Changes
