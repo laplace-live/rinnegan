@@ -1,4 +1,4 @@
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import type { EventSheet } from '@laplace.live/rinnegan-sdk'
 
 /** On-disk encodings of a LAPLACE Chat Archive (`.lca`); identified by magic bytes only. */

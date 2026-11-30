@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 
 import { decodeArchiveText, detectArchiveFormat, parseArchiveJson } from '@/sources/archive'
 import { toSpendEvent } from '@/sources/events'

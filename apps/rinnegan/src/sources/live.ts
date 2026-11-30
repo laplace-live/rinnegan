@@ -1,5 +1,5 @@
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import { ConnectionState, LaplaceEventBridgeClient } from '@laplace.live/event-bridge-sdk'
-import type { LaplaceEvent } from '@laplace.live/event-types'
 import type { ChatMessage, SkipReason } from '@laplace.live/rinnegan-sdk'
 import { toChatMessage } from '@laplace.live/rinnegan-sdk'
 
