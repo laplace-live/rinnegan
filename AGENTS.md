@@ -52,7 +52,7 @@ Both packages are published to npm by the Release workflow, never by hand.
   license ships with it. Keep `engines.bun` at the oldest Bun that passes `bun test`.
 - **SDK**: `tsc` output that browsers load too, so no Bun or Node APIs (`tsconfig.build.json` loads no `types`, so
   using one fails the typecheck) and no runtime dependencies; `@laplace.live/chat-sdk` is an optional peer, for
-  types only. Its `index.ts` is the public API. It is MIT-licensed, while the CLI and the rest of the repo are
+  types only. Its `index.ts` is the public API. It is Apache-2.0-licensed, while the CLI and the rest of the repo are
   AGPL-3.0.
 
 ## Shipping a change

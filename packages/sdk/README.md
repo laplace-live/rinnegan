@@ -83,4 +83,4 @@ How each kind of 独轮车 is caught, and how accurate that is on real rooms:
 
 ## License
 
-MIT
+Apache-2.0

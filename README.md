@@ -317,4 +317,4 @@ required), so each package's settings on npmjs.com must list GitHub Actions as a
 
 ## License
 
-AGPL-3.0, except the SDK in [`packages/sdk`](packages/sdk), which is MIT.
+AGPL-3.0, except the SDK in [`packages/sdk`](packages/sdk), which is Apache-2.0.

@@ -16,7 +16,7 @@
     "url": "git+https://github.com/laplace-live/rinnegan.git",
     "directory": "packages/sdk"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "LAPLACE Live! <s@laplace.live>",
   "type": "module",
   "sideEffects": false,
